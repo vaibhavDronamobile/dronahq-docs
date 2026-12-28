@@ -3,14 +3,14 @@ sidebar_position: 3
 title: Windsurf
 ---
 
-Connect Windsurf to the DronaHQ Voice MCP server at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
+Connect Windsurf to DronaHQ Communications, the DronaHQ Voice MCP server, at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
 
 Add the server to `~/.codeium/windsurf/mcp_config.json`. Windsurf uses `serverUrl` instead of `url`.
 
 ```json
 {
   "mcpServers": {
-    "dronahq-voice": {
+    "dronahq-communications": {
       "serverUrl": "https://mcp.dronahq.com/voice/mcp"
     }
   }

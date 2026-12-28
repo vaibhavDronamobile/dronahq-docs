@@ -1,5 +1,4 @@
 import React from 'react';
-import VersionedLink from '@site/src/components/VersionedLink';
 
 // Props, all bool
 type ProductBadgeProps = {
@@ -11,61 +10,61 @@ type ProductBadgeProps = {
   self: boolean;
 };
 
-// Create links based on props, we're adding a comma between each product
-function createLinks(props: ProductBadgeProps) {
-  const links: any[] = [];
+// Create labels based on props, we're adding a comma between each product
+function createLabels(props: ProductBadgeProps) {
+  const labels: any[] = [];
   if (props.ce) {
-    links.push(
-      <VersionedLink key="ce" to="/getting-started/overview">
+    labels.push(
+      <span key="ce">
         Community Edition
-      </VersionedLink>
+      </span>
     );
   }
   if (props.free) {
-    links.push(
-      <VersionedLink key="free" to="/hasura-cloud/overview/#cloud-free">
+    labels.push(
+      <span key="free">
         Cloud Free
-      </VersionedLink>
+      </span>
     );
   }
   if (props.standard) {
-    links.push(
-      <VersionedLink key="standard" to="/hasura-cloud/overview/#cloud-professional">
+    labels.push(
+      <span key="standard">
         Cloud Standard
-      </VersionedLink>
+      </span>
     );
   }
   if (props.pro) {
-    links.push(
-      <VersionedLink key="pro" to="/hasura-cloud/overview/#cloud-professional">
+    labels.push(
+      <span key="pro">
         Cloud Professional
-      </VersionedLink>
+      </span>
     );
   }
   if (props.ee) {
-    links.push(
-      <VersionedLink key="ee" to="/hasura-cloud/overview/#cloud-enterprise">
+    labels.push(
+      <span key="ee">
         Cloud Enterprise
-      </VersionedLink>
+      </span>
     );
   }
   if (props.self) {
-    links.push(
-      <VersionedLink key="self" to="/enterprise/overview">
+    labels.push(
+      <span key="self">
         Self-Hosted Enterprise
-      </VersionedLink>
+      </span>
     );
   }
-  return links.map((link, index) => {
-    if (index === links.length - 1) {
-      return link;
+  return labels.map((label, index) => {
+    if (index === labels.length - 1) {
+      return label;
     }
-    return [link, ', '];
+    return [label, ', '];
   });
 }
 
 const ProductBadge = (props: ProductBadgeProps) => (
-  <div className="badge badge--primary heading-badge">Available on: {createLinks(props)}</div>
+  <div className="badge badge--primary heading-badge">Available on: {createLabels(props)}</div>
 );
 
 export default ProductBadge;

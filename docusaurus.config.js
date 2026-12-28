@@ -13,6 +13,29 @@ var gitUser = 'dronahq';
 var gitRepo = 'DronaHQDocs';
 var cname = 'docs.dronahq.com';
 
+/**
+ * Puts the standalone API reference page (src/pages/agents/api-reference.tsx) at the top of the menu's API Reference
+ * section. `pathname://` makes it open in a new tab.
+ */
+const addApiReferencePage = items =>
+  items.map(item => {
+    if (item.type !== 'category') return item;
+    const children = addApiReferencePage(item.items);
+    if (item.label !== 'API Reference') return { ...item, items: children };
+    return {
+      ...item,
+      items: [
+        {
+          type: 'link',
+          label: 'API Reference (full page)',
+          href: 'pathname:///agents/api-reference/',
+          customProps: { standalonePage: true },
+        },
+        ...children,
+      ],
+    };
+  });
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: ' ',
@@ -138,6 +161,8 @@ const config = {
         path: 'docs-agents',
         routeBasePath: 'agents',
         sidebarPath: require.resolve('./sidebarsAgents.js'),
+        sidebarItemsGenerator: async ({ defaultSidebarItemsGenerator, ...args }) =>
+          addApiReferencePage(await defaultSidebarItemsGenerator(args)),
         showLastUpdateTime: true,
         breadcrumbs: true,
         exclude: ['**/*.wip'],

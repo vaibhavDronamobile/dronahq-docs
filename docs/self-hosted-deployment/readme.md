@@ -99,7 +99,7 @@ If you are accessing DronaHQ via an IP address instead of `localhost`, update yo
 - [Configure SSL and CA certificates](/self-hosted-deployment/configure-ssl-and-ca-certificates)
 - [Configure External Databases](/self-hosted-deployment/configure-external-databases)
 - [Environment Variables](/self-hosted-deployment/environment-variables)
-- [Horizontal Scaling](/self-hosted-deployment/horizontal-scaling)
+- [Horizontal Scaling](/self-hosted-deployment/horizantal-scaling)
 - [Update DronaHQ to Latest version](/self-hosted-deployment/update-dronahq-to-latest)
 - [Concepts](/self-hosted-deployment/concepts/migrate-from-cloud-to-self-hosted)
 

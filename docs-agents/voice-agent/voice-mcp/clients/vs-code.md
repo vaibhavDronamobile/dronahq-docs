@@ -3,14 +3,14 @@ sidebar_position: 4
 title: VS Code
 ---
 
-Connect VS Code to the DronaHQ Voice MCP server at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
+Connect VS Code to DronaHQ Communications, the DronaHQ Voice MCP server, at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
 
 Add the server to `~/.vscode/mcp.json`:
 
 ```json
 {
   "mcpServers": {
-    "dronahq-voice": {
+    "dronahq-communications": {
       "url": "https://mcp.dronahq.com/voice/mcp"
     }
   }

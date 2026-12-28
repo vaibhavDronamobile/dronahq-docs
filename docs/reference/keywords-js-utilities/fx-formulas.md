@@ -160,7 +160,7 @@ STRTOUNIX("03-12-2019","DD-MM-YYYY")
 > 1575331200000
 
 
-For More Info on Format - Refer [here](/reference/fx-formulas/#concept)
+For More Info on Format - Refer [here](#concept)
 
 ## TIMEOFFSET
 

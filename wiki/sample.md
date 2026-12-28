@@ -172,7 +172,7 @@ sequenceDiagram
         <h4>Basics</h4>
       </div>
       <p>You can get up and running with DronaHQ in minutes by following our Getting Started guide.</p>
-      <VersionedLink to="/docs/getting-started/start-building">
+      <VersionedLink to="/getting-started/start-building">
         See Getting Started <ArrowRight className="arrow" />
       </VersionedLink>
     </div>
@@ -181,7 +181,7 @@ sequenceDiagram
         <h4>GraphQL API</h4>
       </div>
       <p>We provide an instant GraphQL API by generating your GraphQL schema for you based on your data.</p>
-      <VersionedLink to="/docs/getting-started/start-building">
+      <VersionedLink to="/getting-started/start-building">
         See GraphQL Schema <ArrowRight className="arrow" />
       </VersionedLink>
     </div>
@@ -190,7 +190,7 @@ sequenceDiagram
         <h4>GraphQL API</h4>
       </div>
       <p>We provide an instant GraphQL API by generating your GraphQL schema for you based on your data.</p>
-      <VersionedLink to="/docs/getting-started/start-building">
+      <VersionedLink to="/getting-started/start-building">
         See GraphQL Schema <ArrowRight className="arrow" />
       </VersionedLink>
     </div>
@@ -204,21 +204,21 @@ sequenceDiagram
       <div class="containerCol">
       <Image class="containerImage" src="/img/widget-icon.png" alt="widgets"/>
       </div> 
-      <p><strong>Reference docs</strong></p><p><a href="/reference/widgets">Widgets<br/></a><a href="/reference/datasources">Datasources</a><br/><a href="/reference/DronaHQ-framework">Framework</a></p>  
+      <p><strong>Reference docs</strong></p><p><a href="/category/controls">Widgets<br/></a><a href="/datasource-overview">Datasources</a><br/><a href="/binding-data/data-binding-framework">Framework</a></p>  
    </div>
    
    <div class="containerColumnSampleApp columnGrid column-two">
       <div class="containerCol">
       <Image class="containerImage" src="/img/framework-icon.png" alt="framework"/>
       </div> 
-      <p><strong>Useful features</strong></p><p><a href="/advanced-concepts/version-control-with-git">Version control using Git</a><br/><a href="/getting-started/setup/instance-configuration/authentication">Single sign-on (SSO)</a><br/><a href="/advanced-concepts/granular-access-control">Granular access control</a></p>
+      <p><strong>Useful features</strong></p><p><a href="/git-sync">Version control using Git</a><br/><a href="/category/sso">Single sign-on (SSO)</a><br/><a href="/building-apps-concepts/app-permissions">Granular access control</a></p>
    </div>
 
    <div class=" containerColumnSampleApp columnGrid column-three">
   <div class="containerCol">
          <Image class="containerImage" src="/img/support.png" alt="get help"/>
       </div> 
-    <p><strong>Get help</strong></p><p><a href="/learning-and-resources/sample-apps">Sample apps</a><br/><a href="/learning-and-resources/integrations">Third-party integration</a><br/><a href="/help-and-support/troubleshooting-guide">Troubleshooting</a></p>
+    <p><strong>Get help</strong></p><p><a href="/getting-started/start-building">Start building</a><br/><a href="/category/connectors">Third-party integration</a><br/><a href="/category/debugging-apps">Troubleshooting</a></p>
    </div>
   
 </div>

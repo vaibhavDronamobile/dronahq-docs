@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Data Request Policy
 ---
 
-When necessary to operate and maintain our Services, DronaHQ processes Customer Data. Occasionally, third parties—including end users and government authorities—seek additional access to or removal of that data. This Policy sets out how DronaHQ handles such requests. Capitalized terms not defined here have the meanings set forth in the [Customer Terms of Service](/legal/customer-user-agreement/customer-terms). If there is any conflict between this Policy and those Terms, the Terms will control.
+When necessary to operate and maintain our Services, DronaHQ processes Customer Data. Occasionally, third parties—including end users and government authorities—seek additional access to or removal of that data. This Policy sets out how DronaHQ handles such requests. Capitalized terms not defined here have the meanings set forth in the [Customer Terms of Service](/legal/apps-and-agents/customer-user-agreement/customer-terms). If there is any conflict between this Policy and those Terms, the Terms will control.
 
 ---
 

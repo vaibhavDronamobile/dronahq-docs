@@ -138,7 +138,9 @@ export default function DocSidebarItemCategory({ item, onItemClick, activePath, 
     else if (item.type == "category")
       return getItemLink(item.items?.[0]);
   }
-  if (items?.[0]) catlink = getItemLink(items?.[0]);
+  // The Next / Previous links use this; a page outside the docs isn't one of their stops.
+  const firstDocItem = items?.find(child => !child.customProps?.standalonePage);
+  if (firstDocItem) catlink = getItemLink(firstDocItem);
 
   return (
     <li

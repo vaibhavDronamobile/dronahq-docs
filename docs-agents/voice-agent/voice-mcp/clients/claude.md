@@ -6,7 +6,7 @@ import ClaudeConnect from '@site/src/components/ClaudeConnect';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-Connect Claude (Desktop and claude.ai) or Claude Code to the DronaHQ Voice MCP server at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
+Connect Claude (Desktop and claude.ai) or Claude Code to DronaHQ Communications, the DronaHQ Voice MCP server, at `https://mcp.dronahq.com/voice/mcp`. You sign in with your DronaHQ account over OAuth, so no token is needed.
 
 ## Claude (Desktop and claude.ai)
 
@@ -64,10 +64,10 @@ While a card is open, Claude can mark a custom connector **Unverified**. That is
 ## Claude Code
 
 ```bash
-claude mcp add --transport http dronahq-voice https://mcp.dronahq.com/voice/mcp
+claude mcp add --transport http dronahq-communications https://mcp.dronahq.com/voice/mcp
 ```
 
-Then run `/mcp` in a Claude Code session, select `dronahq-voice`, and choose Authenticate.
+Then run `/mcp` in a Claude Code session, select `dronahq-communications`, and choose Authenticate.
 
 Claude Code shows text replies, not interactive cards.
 

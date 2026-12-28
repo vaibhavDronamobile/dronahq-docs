@@ -49,7 +49,7 @@ In general, you are not subject to a statutory or contractual obligation to prov
 
 ## How We Process your Information and our Legal Bases (under GDPR) for Doing So
 
-Customer Data will be used by DronaHQ in accordance with Customer's instructions, including any applicable terms in the [Customer Terms of Service](/legal/customer-user-agreement/customer-terms) ("Terms"), Subscription Agreement, or DPA, and as required by applicable law. As explained above, in general, DronaHQ is a processor of Customer Data and the Customer is the controller. The Customer may, for example, use the Services to provision or deprovision access to the Custom App, enable or disable Third Party Services, manage permissions and otherwise apply its policies to the Services.
+Customer Data will be used by DronaHQ in accordance with Customer's instructions, including any applicable terms in the [Customer Terms of Service](/legal/apps-and-agents/customer-user-agreement/customer-terms) ("Terms"), Subscription Agreement, or DPA, and as required by applicable law. As explained above, in general, DronaHQ is a processor of Customer Data and the Customer is the controller. The Customer may, for example, use the Services to provision or deprovision access to the Custom App, enable or disable Third Party Services, manage permissions and otherwise apply its policies to the Services.
 
 DronaHQ uses Other Information to operate our Services, Website and business for the following purposes:
 
@@ -143,7 +143,7 @@ The following safeguards are applied where DronaHQ transfers Personal Data betwe
 
 DronaHQ retains Customer Data in line with the Customer's instructions (including through use of the Services, the performance of any applicable terms in the Subscription Agreement and DPA), and as required by applicable law.
 
-Depending on the Services, Customer may be able to customize its retention settings and apply those customized settings at the Custom App level or other level. The Customer may also apply different settings to Customer Data. The deletion of Customer Data and other use of the Services by the Customer may result in the deletion and/or de-identification of certain associated Other Information. For more detail, please review [DronaHQ's Security Practices Page](/legal/privacy-data-protection-and-security/security-practices) or contact the Customer.
+Depending on the Services, Customer may be able to customize its retention settings and apply those customized settings at the Custom App level or other level. The Customer may also apply different settings to Customer Data. The deletion of Customer Data and other use of the Services by the Customer may result in the deletion and/or de-identification of certain associated Other Information. For more detail, please review [DronaHQ's Security Practices Page](/legal/apps-and-agents/privacy-data-protection-and-security/security-practices) or contact the Customer.
 
 ### Other Information
 

@@ -5,11 +5,11 @@ toc_min_heading_level: 2
 toc_max_heading_level: 4
 ---
 
-The DronaHQ Voice MCP server exposes your voice agents as tools via the Model Context Protocol (MCP), so you can manage agents, phone numbers, and calls from any MCP-compatible AI assistant (like Claude) or agent framework.
+**DronaHQ Communications** is the DronaHQ Voice MCP server. It exposes your voice agents as tools via the Model Context Protocol (MCP), so you can manage agents, phone numbers, and calls from any MCP-compatible AI assistant (like Claude) or agent framework.
 
 Use this server to connect your AI workflows to real-world telephony, automate voice tasks, and build richer conversational agents.
 
-In Claude, the connector is named **DronaHQ Communications**. Claude also shows calls and campaigns as [interactive cards](#interactive-cards-in-claude) that update by themselves.
+DronaHQ Communications is also the connector's name in Claude. Claude shows calls and campaigns as [interactive cards](#interactive-cards-in-claude) that update by themselves.
 
 Looking to give a DronaHQ agent access to external MCP tools instead? See [Tools Overview](../../getting-started/tools-overview.mdx).
 
@@ -40,7 +40,7 @@ Once connected, try asking your agent: “List my DronaHQ voice agents.”
 
 ## Available tools
 
-The DronaHQ Voice MCP server exposes the tools below, grouped by area. Tools declare whether they are read-only or destructive, so most clients let you set approvals per tool. Groups prefixed with VocaLoop collect structured data from a recipient through a secure form link, a WhatsApp question loop, or a WhatsApp form.
+DronaHQ Communications exposes the tools below, grouped by area. Tools declare whether they are read-only or destructive, so most clients let you set approvals per tool. Groups prefixed with VocaLoop collect structured data from a recipient through a secure form link, a WhatsApp question loop, or a WhatsApp form.
 
 ### Agents
 
@@ -520,7 +520,7 @@ To test without a phone, ask to talk to the agent and pick **Draft**: `talk_to_a
 
 ### Sign-in fails or keeps asking me to authenticate
 
-Clear the saved authentication for `dronahq-voice` in your client and connect again. Make sure you can sign in to DronaHQ with the same account.
+Clear the saved authentication for `dronahq-communications` (or the name you added the server under, such as `dronahq-voice`) in your client and connect again. Make sure you can sign in to DronaHQ with the same account.
 
 ### A voice agent I expected isn't listed
 

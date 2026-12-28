@@ -822,8 +822,13 @@ The commands sent to the call through [live call control](/agents/voice-agent/ap
       "type": "say",
       "at": "2026-06-23T10:14:40.512331+00:00",
       "result": "ok",
-      "command_id": "say-001",
-      "args": { "text": "One moment, I'm checking your order." }
+      "command_id": "say-0001",
+      "args": {
+        "content": "One moment, I'm checking your order.",
+        "content_len": 36,
+        "interrupt": true,
+        "allow_barge_in": true
+      }
     }
   ],
   "has_more": false
@@ -836,7 +841,7 @@ The commands sent to the call through [live call control](/agents/voice-agent/ap
 | `at` | When the command was sent |
 | `result` | `ok`, `error`, `timeout` (sent, but the call didn't answer in time) or `pending` |
 | `command_id` | The `command_id` sent with the command |
-| `args` | The command's body. Texts over 200 characters are cut, with the full length in a `<field>_len` key, and a transfer target shows only its last 4 characters |
+| `args` | The command's body. Texts over 200 characters are cut, a `<field>_len` key gives the full length, and a transfer target shows only its last 4 characters |
 
 Commands refused before they reached the call (the call wasn't ready, or the rate limit was hit) aren't listed. A call nothing was sent to returns an empty `actions` list, not a `404`, and so does an unknown `call_id` or a call from another workspace.
 

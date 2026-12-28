@@ -53,7 +53,7 @@ type Props = {
   name?: string;
 };
 
-export default function ClaudeConnect({ mode, url, name = 'DronaHQ Voice' }: Props) {
+export default function ClaudeConnect({ mode, url, name = 'DronaHQ Communications' }: Props) {
   const [state, setState] = useState<'idle' | 'opening' | 'opened' | 'missing'>('idle');
 
   if (mode === 'web') {

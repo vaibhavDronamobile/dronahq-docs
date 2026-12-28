@@ -34,7 +34,7 @@ Other ways to create and change agents:
 
 - In the builder, [Artisan](/agents/getting-started/artisan) makes changes for you when you describe them.
 - The [Voice Agents API](/agents/voice-agent/api/voice-agents) creates and updates agents from your own system.
-- The [Voice MCP](/agents/voice-agent/voice-mcp/overview) lets an AI assistant, such as Claude, manage your agents, phone numbers and calls.
+- The [Voice MCP](/agents/voice-agent/voice-mcp/overview), DronaHQ Communications, lets an AI assistant, such as Claude, manage your agents, phone numbers and calls.
 
 ## Configure the Agent
 
